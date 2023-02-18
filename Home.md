@@ -1,1 +1,1 @@
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1vVZZAFnWKFp6dVN6WT0CC6oTw-M1SoSQz7ZmgvhbO-d3RMPIqruZN7j5h0JJiP1T60Jn5uRRFvoGHuWJvFIJFbw3o3I7H_qYqDHFvvtcgh3B_c9fAAs3ZWYv7TPM9f9Xzo8csOSlzOprmjyTAM93D-Qz3eZQztM0isq7Gjxd5oDAP6gksXFA1wfL/s2000/Violeta%20Diagrama%20de%20Cola%20de%20Pescado%20Organizador%20Gr%C3%A1fico.png)
+hi
